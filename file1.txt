@@ -1,0 +1,11 @@
+HELLO OS LAB!!
+HELLO . OS LAB!!
+1. Definition: An Operating System (OS) is system software that manages computer hardware and software resources.
+2. User Interface: It provides an interface between the user and the computer.
+3. Process Management: It manages running programs and allocates CPU time to different processes.
+4. Memory Management: It manages RAM and allocates memory to running applications.
+5. File Management: It creates, stores, organizes, copies, moves and deletes files and folders.
+6. Device Management: It controls hardware devices such as keyboards, printers, monitors and storage devices.
+7. Security: It protects computer data through user accounts, passwords and access permissions.
+8. Examples: Windows, Linux, macOS, Android and iOS are examples of operating systems.
+Conclusion: An operating system is essential because it makes communication between users, applications and computer hardware easier.
